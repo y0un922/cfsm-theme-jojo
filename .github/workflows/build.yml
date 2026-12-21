@@ -1,0 +1,75 @@
+name: Build CFSM JoJo Theme to dist
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cfsm-theme-dist
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Capture source commit message
+        id: meta
+        run: |
+          MSG=$(git log -1 --pretty=%s)
+          {
+            echo "msg<<EOF"
+            echo "$MSG"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build theme bundle
+        env:
+          API_BASE: ${{ secrets.API_BASE }}
+          TITLE: ${{ secrets.TITLE }}
+          BACKGROUND_IMAGE: ${{ secrets.BACKGROUND_IMAGE }}
+          CSP_API: ${{ secrets.CSP_API }}
+          CSP_STATIC: ${{ secrets.CSP_STATIC }}
+        run: npm run build
+
+      - name: Append build artifacts to dist branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git ls-remote --exit-code --heads origin dist >/dev/null 2>&1; then
+            git fetch origin dist:dist
+            git worktree add _dist_wt dist
+          else
+            git worktree add --orphan -b dist _dist_wt
+          fi
+
+          find _dist_wt -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
+          cp -r dist/index.html dist/assets _dist_wt/
+
+          cd _dist_wt
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No build artifact changes to commit."
+            exit 0
+          fi
+
+          git commit -m "${{ steps.meta.outputs.msg }}"
+          git push origin dist

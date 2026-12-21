@@ -1,0 +1,322 @@
+/* ==========================================================================
+   JOJO'S BIZARRE MONITOR — Official Portal & Golden Wind Design System
+   Direction A (Default): Vento Aureo Dark Baroque (Obsidian + Gold + Magenta)
+   Direction B (Araki Shift #2): Vento Light (Official GW Champagne Ivory)
+   ========================================================================== */
+
+:root,
+:root[data-palette='vento'] {
+  --bg-canvas: #0e0918;
+  --bg-panel: rgba(18, 12, 31, 0.88);
+  --bg-panel-solid: #150e24;
+  --bg-panel-hover: rgba(26, 17, 45, 0.94);
+  --bg-elevated: rgba(29, 19, 50, 0.86);
+  --backdrop-veil: radial-gradient(ellipse at 50% 24%, rgba(14, 9, 24, 0.16) 0%, rgba(12, 8, 22, 0.54) 68%, rgba(9, 6, 17, 0.78) 100%);
+  --header-bg: rgba(11, 8, 19, 0.92);
+  --header-ink: #fbf4e2;
+  --header-muted: #c8b6de;
+
+  --gold: #e8c15a;
+  --gold-bright: #f8de87;
+  --gold-dim: #9c7a2a;
+  --accent: #e6007e;
+  --accent-bright: #ff36a3;
+  --accent-dim: #990054;
+  --emerald: #36e29c;
+  --warn: #f59e0b;
+  --crimson: #ff335c;
+  --ink: #fbf4e2;
+  --ink-muted: #c6b7dc;
+  --ink-on-accent: #ffffff;
+
+  --border-gold: rgba(232, 193, 90, 0.72);
+  --border-inner: rgba(232, 193, 90, 0.28);
+  --border-subtle: rgba(232, 193, 90, 0.22);
+  --filigree: #e8c15a;
+  --diamond-fill: rgba(232, 193, 90, 0.07);
+  --diamond-header: rgba(232, 193, 90, 0.08);
+  --edge-stroke: rgba(232, 193, 90, 0.2);
+  --slot-empty: rgba(255, 255, 255, 0.09);
+  --comic-shadow: 0 10px 26px rgba(4, 2, 10, 0.62), 4px 4px 0 rgba(7, 3, 14, 0.85);
+  --halftone-dot: rgba(230, 0, 126, 0.12);
+
+  --carrier-ct: #5ec2f7;
+  --carrier-cu: #f59e0b;
+  --carrier-cm: #36e29c;
+  --carrier-bd: #e6007e;
+  --carrier-n1: #c084fc;
+  --carrier-n2: #fb7185;
+  --carrier-n3: #2dd4bf;
+  --carrier-n4: #facc15;
+}
+
+/* Direction B — Official Golden Wind Website Champagne Ivory Light Mode */
+:root[data-palette='gallery'] {
+  --bg-canvas: #f6f1e4;
+  --bg-panel: rgba(255, 253, 248, 0.94);
+  --bg-panel-solid: #fffdf8;
+  --bg-panel-hover: rgba(255, 254, 250, 0.99);
+  --bg-elevated: rgba(242, 234, 213, 0.82);
+  --backdrop-veil: linear-gradient(180deg, rgba(246, 241, 228, 0.52) 0%, rgba(246, 241, 228, 0.72) 55%, rgba(246, 241, 228, 0.82) 100%);
+  /* Keep top/bottom portal bar deep obsidian black-gold just like jojo-portal.com/anime/gw/ */
+  --header-bg: rgba(16, 13, 22, 0.96);
+  --header-ink: #fbf4e2;
+  --header-muted: #c9bfd6;
+
+  --gold: #a68635;
+  --gold-bright: #c5a650;
+  --gold-dim: #c9b57a;
+  --accent: #e6007e;
+  --accent-bright: #ff269c;
+  --accent-dim: #a8005b;
+  --emerald: #0f8a58;
+  --warn: #c76b14;
+  --crimson: #d61b48;
+  --ink: #221936;
+  --ink-muted: #65597d;
+  --ink-on-accent: #ffffff;
+
+  --border-gold: rgba(182, 152, 74, 0.82);
+  --border-inner: rgba(197, 174, 110, 0.48);
+  --border-subtle: rgba(166, 134, 53, 0.26);
+  --filigree: #b59442;
+  --diamond-fill: rgba(186, 160, 92, 0.09);
+  --diamond-header: rgba(232, 193, 90, 0.065);
+  --edge-stroke: rgba(230, 0, 126, 0.22);
+  --slot-empty: rgba(34, 25, 54, 0.09);
+  --comic-shadow: 0 6px 18px rgba(105, 84, 34, 0.14), 3px 3px 0 rgba(182, 152, 74, 0.26);
+  --halftone-dot: rgba(230, 0, 126, 0.1);
+
+  --carrier-ct: #0284c7;
+  --carrier-cu: #d97706;
+  --carrier-cm: #059669;
+  --carrier-bd: #e6007e;
+  --carrier-n1: #7c3aed;
+  --carrier-n2: #e11d48;
+  --carrier-n3: #0d9488;
+  --carrier-n4: #b45309;
+}
+
+/* Araki Color Shift: Part III — THE WORLD */
+:root[data-palette='theworld'] {
+  --bg-canvas: #0b120d;
+  --bg-panel: rgba(15, 24, 17, 0.88);
+  --bg-panel-solid: #111c14;
+  --bg-panel-hover: rgba(22, 34, 25, 0.94);
+  --bg-elevated: rgba(26, 40, 29, 0.84);
+  --backdrop-veil: radial-gradient(ellipse at 50% 24%, rgba(11, 18, 13, 0.18) 0%, rgba(9, 15, 11, 0.56) 68%, rgba(7, 11, 8, 0.78) 100%);
+  --header-bg: rgba(9, 15, 11, 0.94);
+  --header-ink: #f7f4e6;
+  --header-muted: #a9c2af;
+
+  --gold: #f4cb4e;
+  --gold-bright: #ffe27a;
+  --gold-dim: #a88824;
+  --accent: #2ee682;
+  --accent-bright: #5effa8;
+  --accent-dim: #1b8c50;
+  --emerald: #38bdf8;
+  --warn: #f59e0b;
+  --crimson: #ff4b61;
+  --ink: #f7f4e6;
+  --ink-muted: #a9c2af;
+  --ink-on-accent: #08120a;
+
+  --border-gold: rgba(244, 203, 78, 0.72);
+  --border-inner: rgba(244, 203, 78, 0.28);
+  --border-subtle: rgba(46, 230, 130, 0.24);
+  --filigree: #f4cb4e;
+  --diamond-fill: rgba(244, 203, 78, 0.045);
+  --diamond-header: rgba(244, 203, 78, 0.06);
+  --edge-stroke: rgba(46, 230, 130, 0.2);
+  --slot-empty: rgba(255, 255, 255, 0.09);
+  --comic-shadow: 0 10px 26px rgba(3, 8, 4, 0.62), 4px 4px 0 rgba(4, 10, 5, 0.86);
+  --halftone-dot: rgba(46, 230, 130, 0.11);
+}
+
+/* Araki Color Shift: Part IV — MORIOH (Yellow Sky + Cobalt + Crazy Diamond Pink) */
+:root[data-palette='morioh'] {
+  --bg-canvas: #101938;
+  --bg-panel: rgba(18, 29, 66, 0.88);
+  --bg-panel-solid: #15224d;
+  --bg-panel-hover: rgba(25, 40, 88, 0.94);
+  --bg-elevated: rgba(29, 46, 100, 0.84);
+  --backdrop-veil: radial-gradient(ellipse at 50% 24%, rgba(16, 25, 56, 0.16) 0%, rgba(12, 20, 48, 0.54) 68%, rgba(9, 15, 36, 0.78) 100%);
+  --header-bg: rgba(12, 19, 46, 0.94);
+  --header-ink: #fcf9ef;
+  --header-muted: #bad0f7;
+
+  --gold: #ffe44d;
+  --gold-bright: #fff08a;
+  --gold-dim: #c2a629;
+  --accent: #ff3898;
+  --accent-bright: #ff69b2;
+  --accent-dim: #b52168;
+  --emerald: #3df5c4;
+  --warn: #ffb74d;
+  --crimson: #ff4769;
+  --ink: #fcf9ef;
+  --ink-muted: #bad0f7;
+  --ink-on-accent: #ffffff;
+
+  --border-gold: rgba(255, 228, 77, 0.72);
+  --border-inner: rgba(255, 228, 77, 0.3);
+  --border-subtle: rgba(61, 245, 196, 0.25);
+  --filigree: #ffe44d;
+  --diamond-fill: rgba(255, 228, 77, 0.048);
+  --diamond-header: rgba(255, 228, 77, 0.065);
+  --edge-stroke: rgba(255, 56, 152, 0.22);
+  --slot-empty: rgba(255, 255, 255, 0.1);
+  --comic-shadow: 0 10px 26px rgba(5, 10, 26, 0.62), 4px 4px 0 rgba(7, 12, 32, 0.86);
+  --halftone-dot: rgba(255, 56, 152, 0.12);
+}
+
+/* Araki Color Shift: Part VI — STONE OCEAN */
+:root[data-palette='stoneocean'] {
+  --bg-canvas: #081524;
+  --bg-panel: rgba(13, 28, 48, 0.88);
+  --bg-panel-solid: #0f2036;
+  --bg-panel-hover: rgba(18, 38, 64, 0.94);
+  --bg-elevated: rgba(21, 44, 74, 0.84);
+  --backdrop-veil: radial-gradient(ellipse at 50% 24%, rgba(8, 21, 36, 0.16) 0%, rgba(7, 18, 32, 0.56) 68%, rgba(5, 13, 24, 0.78) 100%);
+  --header-bg: rgba(7, 18, 31, 0.94);
+  --header-ink: #eff8ff;
+  --header-muted: #a6c4e0;
+
+  --gold: #bef74d;
+  --gold-bright: #d9ff85;
+  --gold-dim: #76a626;
+  --accent: #ff2e8c;
+  --accent-bright: #ff62ab;
+  --accent-dim: #ad175c;
+  --emerald: #38e0ff;
+  --warn: #fbbf24;
+  --crimson: #ff5575;
+  --ink: #eff8ff;
+  --ink-muted: #a6c4e0;
+  --ink-on-accent: #ffffff;
+
+  --border-gold: rgba(190, 247, 77, 0.7);
+  --border-inner: rgba(56, 224, 255, 0.3);
+  --border-subtle: rgba(56, 224, 255, 0.24);
+  --filigree: #bef74d;
+  --diamond-fill: rgba(56, 224, 255, 0.048);
+  --diamond-header: rgba(190, 247, 77, 0.06);
+  --edge-stroke: rgba(255, 46, 140, 0.24);
+  --slot-empty: rgba(255, 255, 255, 0.09);
+  --comic-shadow: 0 10px 26px rgba(2, 8, 16, 0.62), 4px 4px 0 rgba(3, 10, 18, 0.86);
+  --halftone-dot: rgba(56, 224, 255, 0.11);
+}
+
+/* Araki Color Shift: Part V — KING CRIMSON */
+:root[data-palette='crimson'] {
+  --bg-canvas: #18060c;
+  --bg-panel: rgba(34, 10, 19, 0.89);
+  --bg-panel-solid: #240b14;
+  --bg-panel-hover: rgba(46, 14, 26, 0.94);
+  --bg-elevated: rgba(52, 16, 30, 0.84);
+  --backdrop-veil: radial-gradient(ellipse at 50% 24%, rgba(24, 6, 12, 0.18) 0%, rgba(19, 5, 10, 0.58) 68%, rgba(13, 3, 7, 0.8) 100%);
+  --header-bg: rgba(18, 5, 10, 0.94);
+  --header-ink: #fbf2e8;
+  --header-muted: #d6b0bc;
+
+  --gold: #f5c962;
+  --gold-bright: #ffe194;
+  --gold-dim: #a88230;
+  --accent: #ff264e;
+  --accent-bright: #ff5978;
+  --accent-dim: #a61430;
+  --emerald: #42e09b;
+  --warn: #fb923c;
+  --crimson: #ff3b5f;
+  --ink: #fbf2e8;
+  --ink-muted: #d6b0bc;
+  --ink-on-accent: #ffffff;
+
+  --border-gold: rgba(245, 201, 98, 0.72);
+  --border-inner: rgba(255, 38, 78, 0.3);
+  --border-subtle: rgba(255, 38, 78, 0.26);
+  --filigree: #f5c962;
+  --diamond-fill: rgba(255, 38, 78, 0.055);
+  --diamond-header: rgba(245, 201, 98, 0.06);
+  --edge-stroke: rgba(255, 38, 78, 0.24);
+  --slot-empty: rgba(255, 255, 255, 0.09);
+  --comic-shadow: 0 10px 26px rgba(10, 2, 5, 0.64), 4px 4px 0 rgba(12, 2, 5, 0.88);
+  --halftone-dot: rgba(255, 38, 78, 0.12);
+}
+
+:root {
+  --font-display: 'Cinzel', 'Cinzel Decorative', 'Noto Serif SC', Georgia, serif;
+  --font-ui: 'Space Grotesk', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--bg-canvas);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: 14px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  transition: background-color 0.28s ease, color 0.22s ease;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Official JoJo Tall Harlequin Argyle Lattice (Golden Wind / ASBR geometry) */
+.jojo-harlequin {
+  background-color: var(--bg-panel);
+  background-image:
+    linear-gradient(60deg, var(--diamond-fill) 25%, transparent 25.5%, transparent 75%, var(--diamond-fill) 75%, var(--diamond-fill)),
+    linear-gradient(120deg, var(--diamond-fill) 25%, transparent 25.5%, transparent 75%, var(--diamond-fill) 75%, var(--diamond-fill)),
+    linear-gradient(60deg, var(--diamond-fill) 25%, transparent 25.5%, transparent 75%, var(--diamond-fill) 75%, var(--diamond-fill)),
+    linear-gradient(120deg, var(--diamond-fill) 25%, transparent 25.5%, transparent 75%, var(--diamond-fill) 75%, var(--diamond-fill));
+  background-size: 24px 42px;
+  background-position: 0 0, 0 0, 12px 21px, 12px 21px;
+}
+
+.jojo-harlequin-bar {
+  background-color: var(--header-bg);
+  background-image:
+    linear-gradient(60deg, var(--diamond-header) 25%, transparent 25.5%, transparent 75%, var(--diamond-header) 75%, var(--diamond-header)),
+    linear-gradient(120deg, var(--diamond-header) 25%, transparent 25.5%, transparent 75%, var(--diamond-header) 75%, var(--diamond-header)),
+    linear-gradient(60deg, var(--diamond-header) 25%, transparent 25.5%, transparent 75%, var(--diamond-header) 75%, var(--diamond-header)),
+    linear-gradient(120deg, var(--diamond-header) 25%, transparent 25.5%, transparent 75%, var(--diamond-header) 75%, var(--diamond-header));
+  background-size: 22px 38px;
+  background-position: 0 0, 0 0, 11px 19px, 11px 19px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
